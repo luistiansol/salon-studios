@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lilli's Nails | Atelier de Uñas en Indianapolis</title>
+    <title>Lilli's Nails | Salon de Uñas en Indianapolis</title>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -321,7 +321,7 @@
             <div class="hero-content">
                 <span class="subtitle">Lilli's Nails • Atelier Boutique</span>
                 <h1>Belleza en la punta de tus <span>dedos.</span></h1>
-                <p>Un atelier íntimo en Speedway donde la artesanía se encuentra con la calma. Manicuras y pedicuras a medida, diseñadas para ti por Yoseling Brizuela.</p>
+                <p>Un Salon íntimo en Speedway donde la artesanía se encuentra con la calma. Manicuras y pedicuras a medida, diseñadas para ti por Yoseling Brizuela.</p>
                 
                 <div class="cta-buttons">
                     <a href="https://wa.me/14639995655?text=Hola%20Yoseling%2C%20vengo%20de%20TikTok%21%20Me%20interesa%20agendar%20una%20cita%20para%20mis%20u%C3%B1as%20en%20el%20%C3%A1rea%20de%20Speedway" class="btn btn-primary" target="_blank">Reserva tu Cita</a>
